@@ -1,2 +1,2 @@
-# Koris
+# Korix
 
